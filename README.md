@@ -6,10 +6,10 @@
 - MSc in Computer Science, with **6 peer-reviewed papers** in data visualization, HCI and machine learning.
 - View my DevOps article series on [Medium](https://medium.com/@romy6047).
 
-[![Website](https://img.shields.io/badge/Website-sebastiangomes.com-000000?style=flat-square)](https://sebastiangomes.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sebastian--romy-000000?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebastian-romy)
-[![Medium](https://img.shields.io/badge/Medium-@romy6047-000000?style=flat-square)](https://medium.com/@romy6047)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-000000?style=flat-square)](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en)
+[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge)](https://sebastiangomes.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebastian-romy)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge)](https://medium.com/@romy6047)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-000000?style=for-the-badge)](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en)
 
 ## Tech stack
 
