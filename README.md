@@ -11,7 +11,7 @@
 [![Medium](https://img.shields.io/badge/Medium-@romy6047-000000?style=flat-square)](https://medium.com/@romy6047)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en)
 
-## 🛠 Tech stack
+## Tech stack
 
 **Languages**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
