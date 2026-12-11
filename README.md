@@ -34,16 +34,6 @@
 - **Astha IT**: Where I started out, building Angular apps and ASP.NET features for a property management platform.
 
 
-## Featured repos
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [**tidy-desktop**](https://github.com/romy47/tidy-desktop) | A private AI that understands messy Downloads and Desktop folders, answers questions about your files, and suggests cleanups you approve. Runs on Anthropic or a local Ollama model. | Python, FastAPI, SQLAlchemy, LLMs |
-| [**natural_query_writer**](https://github.com/romy47/natural_query_writer_angular_app) | A search interface for writing complex Boolean queries in plain English, block by block, with Wikipedia autocomplete. | Angular, TypeScript |
-| [**digital_library_API**](https://github.com/romy47/digital_library_API) + [**app**](https://github.com/romy47/digital_library_angular_app) | An academic digital library search system with JWT refresh-token auth, a three-tier API and a personal workspace. Used as the baseline in a controlled user study. | Node.js, Express, TypeScript, MongoDB, Angular |
-| [**portfolio**](https://github.com/romy47/portfolio) | My database-driven portfolio and blog, deployed with Docker, Nginx and Certbot on AWS EC2 with GitHub Actions CI/CD. | Django, PostgreSQL, Docker, AWS |
-| [**load-testing-API-with-k6**](https://github.com/romy47/load-testing-API-with-k6) | Load, stress, spike and soak tests for a Node.js API. | k6, Node.js |
-
 ## Research
 
 6 peer-reviewed papers on information visualization, UX, human-centered computing and NLP. See them on [Google Scholar](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en). DilexSearch, my research project on how people return to search tasks across sessions, was selected for [Cultivator](https://www.cultivator.ca/meet-the-start-cohort-9-companies)'s tech accelerator.
