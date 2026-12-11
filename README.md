@@ -4,7 +4,7 @@
 
 - At **Quarterhill**, I build real-time data platforms used by highway enforcement agencies: live vehicle telemetry pipelines, a Vue 3 management UI, and automated deployment in AWS.
 - MSc in Computer Science, with **6 peer-reviewed papers** in data visualization, HCI and Machine Learning. I presented at **SIGIR 2022**.
-- View my DevOps artcile series on [Medium](https://medium.com/@romy6047).
+- View my DevOps article series on [Medium](https://medium.com/@romy6047).
 
 [![Website](https://img.shields.io/badge/Website-sebastiangomes.com-0A66C2?style=flat-square)](http://sebastiangomes.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sebastian--romy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebastian-romy)
