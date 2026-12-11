@@ -9,7 +9,7 @@
 [![Website](https://img.shields.io/badge/Website-sebastiangomes.com-0A66C2?style=flat-square)](https://sebastiangomes.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sebastian--romy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sebastian-romy)
 [![Medium](https://img.shields.io/badge/Medium-@romy6047-000000?style=flat-square)](https://medium.com/@romy6047)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Publications-4285F4?style=flat-square)](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en)
 
 ## Tech stack
 
