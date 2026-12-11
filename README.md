@@ -36,4 +36,4 @@
 
 ## Research
 
-6 peer-reviewed papers on information visualization, UX, human-centered computing and NLP. See them on [Google Scholar](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en). DilexSearch, my research project on how people return to search tasks across sessions, was selected for [Cultivator](https://www.cultivator.ca/meet-the-start-cohort-9-companies)'s tech accelerator.
+6 peer-reviewed papers on information visualization, UX, human-centered computing and NLP. See them on [Google Scholar](https://scholar.google.ca/citations?user=QMSg8nsAAAAJ&hl=en). [DilexSearch](https://www.youtube.com/watch?v=XPKdMj6aevM), my research project on how people return to search tasks across sessions, was selected for [Cultivator](https://www.cultivator.ca/meet-the-start-cohort-9-companies)'s tech accelerator.
